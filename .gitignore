@@ -1,0 +1,26 @@
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Datasets grandes (adicione exceções conforme necessário)
+*.csv
+*.xlsx
+*.xls
+!recursos/**/*.csv
+
+# Arquivos temporários
+*.tmp
+*.bak
+*~
+
+# Credenciais e chaves (nunca suba isso!)
+*.json
+service_account*.json
+credentials*.json
